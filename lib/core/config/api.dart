@@ -5,10 +5,10 @@ class ApiConfig {
   static const String localBaseUrl = 'http://10.0.2.2:3001/api';
   // Web / device fisik: ganti dengan IP komputer backend
   static const String localWebBaseUrl = 'http://localhost:3001/api';
-  // Backend yang di-deploy ke Vercel — ganti dengan URL project-mu
-  static const String prodBaseUrl = 'https://coffeeshop-backend.vercel.app/api';
+  // Backend yang di-deploy ke Vercel
+  static const String prodBaseUrl = 'https://backend-azure-ten-50.vercel.app/api';
 
-  static const String environment = 'local'; // 'local' | 'prod'
+  static const String environment = 'prod'; // 'local' | 'prod'
 
   static String get baseUrlForPlatform {
     final base = environment == 'prod'
